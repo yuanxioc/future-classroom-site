@@ -1,0 +1,14 @@
+{
+  "name": "future-classroom-site",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "serve": "node scripts/serve.mjs",
+    "update": "node scripts/update-week.mjs",
+    "publish": "node scripts/publish.mjs"
+  },
+  "dependencies": {
+    "playwright-core": "latest"
+  }
+}

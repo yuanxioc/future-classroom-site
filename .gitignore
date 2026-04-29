@@ -1,0 +1,7 @@
+.edge-profile/
+node_modules/
+.env
+*.log
+*.out
+*.err
+*.tmp
